@@ -1,0 +1,11 @@
+[package]
+name = "frontend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tauri = { version = "1.3", features = ["api-all"] }
+
+[dev-dependencies]
+# front-end assets will live in ui/dist by default for Tauri
+
